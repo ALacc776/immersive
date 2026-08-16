@@ -1,0 +1,23 @@
+# --- Core ---
+python-dotenv>=1.0.0
+httpx>=0.27.0
+
+# --- Spike: recording + audio I/O ---
+sounddevice>=0.4.6
+soundfile>=0.12.1
+numpy>=1.26.0
+
+# --- Spike: scoring ---
+jiwer>=3.0.3            # WER/CER against ground truth
+
+# --- Providers ---
+openai>=1.40.0
+
+# --- Backend ---
+fastapi>=0.111.0
+uvicorn[standard]>=0.30.0
+websockets>=12.0
+
+# --- Optional: local Cantonese ASR (uncomment after the cloud spike) ---
+# faster-whisper>=1.0.3
+# funasr>=1.1.0         # SenseVoice — strongest open Cantonese ASR

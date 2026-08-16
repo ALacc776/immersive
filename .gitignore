@@ -1,0 +1,50 @@
+# --- Secrets ---
+.env
+.env.*
+!.env.example
+*.pem
+secrets.json
+
+# --- Python ---
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+
+# --- Audio / eval data ---
+# Recordings can be large and contain personal voice data.
+# Ground-truth transcripts (data/eval/*.jsonl) stay in git; audio does not.
+*.wav
+*.m4a
+*.mp3
+*.caf
+data/audio/
+data/recordings/
+spike/out/
+
+# --- Model weights ---
+*.bin
+*.safetensors
+*.pt
+models/
+
+# --- Xcode / Swift ---
+DerivedData/
+build/
+*.xcuserstate
+xcuserdata/
+*.xcscmblueprint
+*.xccheckout
+.swiftpm/
+Packages/
+
+# --- macOS ---
+.DS_Store
+
+# --- Editors ---
+.vscode/
+.idea/

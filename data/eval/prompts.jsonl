@@ -1,0 +1,24 @@
+{"id": "cs001", "text": "我想買一張 train ticket", "en_spans": ["train ticket"], "jyutping": "ngo5 soeng2 maai5 jat1 zoeng1", "gloss": "I want to buy a train ticket"}
+{"id": "cs002", "text": "唔該，可唔可以幫我 book 張枱？", "en_spans": ["book"], "jyutping": "m4 goi1, ho2 m4 ho2 ji5 bong1 ngo5 ... zoeng1 toi2", "gloss": "Excuse me, can you book a table for me?"}
+{"id": "cs003", "text": "我今日要去 library 溫書", "en_spans": ["library"], "jyutping": "ngo5 gam1 jat6 jiu3 heoi3 ... wan1 syu1", "gloss": "I need to go to the library to study today"}
+{"id": "cs004", "text": "呢個 app 好難用", "en_spans": ["app"], "jyutping": "ni1 go3 ... hou2 naan4 jung6", "gloss": "This app is hard to use"}
+{"id": "cs005", "text": "你有冇 charger 借我？", "en_spans": ["charger"], "jyutping": "nei5 jau5 mou5 ... ze3 ngo5", "gloss": "Do you have a charger I can borrow?"}
+{"id": "cs006", "text": "我聽日要交 assignment", "en_spans": ["assignment"], "jyutping": "ngo5 ting1 jat6 jiu3 gaau1", "gloss": "I have to hand in an assignment tomorrow"}
+{"id": "cs007", "text": "我住喺 dormitory", "en_spans": ["dormitory"], "jyutping": "ngo5 zyu6 hai2", "gloss": "I live in a dormitory"}
+{"id": "cs008", "text": "呢間餐廳嘅 service 好好", "en_spans": ["service"], "jyutping": "ni1 gaan1 caan1 teng1 ge3 ... hou2 hou2", "gloss": "This restaurant's service is very good"}
+{"id": "cs009", "text": "我唔記得咗個 password", "en_spans": ["password"], "jyutping": "ngo5 m4 gei3 dak1 zo2 go3", "gloss": "I forgot the password"}
+{"id": "cs010", "text": "你可唔可以 explain 多次？", "en_spans": ["explain"], "jyutping": "nei5 ho2 m4 ho2 ji5 ... do1 ci3", "gloss": "Can you explain it again?"}
+{"id": "cs011", "text": "我想 order 一杯凍檸茶", "en_spans": ["order"], "jyutping": "ngo5 soeng2 ... jat1 bui1 dung3 ning2 caa4", "gloss": "I want to order an iced lemon tea"}
+{"id": "cs012", "text": "我哋幾點 meeting？", "en_spans": ["meeting"], "jyutping": "ngo5 dei6 gei2 dim2", "gloss": "What time is our meeting?"}
+{"id": "cs013", "text": "我要搭 bus 返學", "en_spans": ["bus"], "jyutping": "ngo5 jiu3 daap3 ... faan1 hok6", "gloss": "I need to take the bus to school"}
+{"id": "cs014", "text": "呢個 project 好 interesting", "en_spans": ["project", "interesting"], "jyutping": "ni1 go3 ... hou2", "gloss": "This project is very interesting (two separate English spans)"}
+{"id": "cs015", "text": "你識唔識用 Excel？", "en_spans": ["Excel"], "jyutping": "nei5 sik1 m4 sik1 jung6", "gloss": "Do you know how to use Excel? (proper noun)"}
+{"id": "cs016", "text": "我需要一個 appointment", "en_spans": ["appointment"], "jyutping": "ngo5 seoi1 jiu3 jat1 go3", "gloss": "I need an appointment"}
+{"id": "ct001", "text": "你好，我叫陳大文", "en_spans": [], "jyutping": "nei5 hou2, ngo5 giu3 can4 daai6 man4", "gloss": "Hello, my name is Chan Tai Man"}
+{"id": "ct002", "text": "唔該埋單", "en_spans": [], "jyutping": "m4 goi1 maai4 daan1", "gloss": "Check please"}
+{"id": "ct003", "text": "你食咗飯未呀？", "en_spans": [], "jyutping": "nei5 sik6 zo2 faan6 mei6 aa3", "gloss": "Have you eaten yet?"}
+{"id": "ct004", "text": "我唔識講廣東話", "en_spans": [], "jyutping": "ngo5 m4 sik1 gong2 gwong2 dung1 waa2", "gloss": "I don't know how to speak Cantonese"}
+{"id": "ct005", "text": "今日天氣好好", "en_spans": [], "jyutping": "gam1 jat6 tin1 hei3 hou2 hou2", "gloss": "The weather is great today"}
+{"id": "ct006", "text": "請問洗手間喺邊度？", "en_spans": [], "jyutping": "cing2 man6 sai2 sau2 gaan1 hai2 bin1 dou6", "gloss": "Where is the restroom?"}
+{"id": "ct007", "text": "我想要一杯凍檸茶", "en_spans": [], "jyutping": "ngo5 soeng2 jiu3 jat1 bui1 dung3 ning2 caa4", "gloss": "I'd like an iced lemon tea"}
+{"id": "ct008", "text": "我聽日返工", "en_spans": [], "jyutping": "ngo5 ting1 jat6 faan1 gung1", "gloss": "I'm going to work tomorrow"}
